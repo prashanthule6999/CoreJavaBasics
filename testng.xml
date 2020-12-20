@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ECX">
+	<parameter name="username" value="prashantHule" />
+	
+	<test name="Smoke test">
+		<groups>
+			<run>
+				<exclude name="Smoke" />
+			</run>
+		</groups>
+
+		<classes>
+			<class name="TestNG.API" />
+			<class name="TestNG.Mobile" />
+			<class name="TestNG.Web" />
+		</classes>
+	</test>
+
+</suite>    
